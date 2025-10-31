@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "minecraft:wheat",
+        "minecraft:kelp"
+    ],
+    "result": {
+        "id": "minecraft:slime_ball",
+        "count": 1
+    }
+}
